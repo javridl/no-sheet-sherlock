@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>HalfTone</title>
 <meta name="description" content="Learn piano pieces one bar at a time. Open a score and the keys to press light up on the keyboard, orange for the right hand and blue for the left.">
-<meta property="og:title" content="HalfTone"><meta property="og:description" content="Learn piano pieces one bar at a time. Open a score and the keys to press light up on the keyboard, orange for the right hand and blue for the left."><meta property="og:image" content="https://javridl.github.io/halftone-piano-learning/icons/icon-512.png">
+<meta property="og:title" content="HalfTone"><meta property="og:description" content="Learn piano pieces one bar at a time. Open a score and the keys to press light up on the keyboard, orange for the right hand and blue for the left."><meta property="og:image" content="https://javridl.github.io/halftone/icons/icon-512.png">
 <meta name="theme-color" content="#fdfdfc">
 <meta name="apple-mobile-web-app-title" content="HalfTone">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -12,7 +12,10 @@
 :root{color-scheme:light;--bg:#fdfdfc;--ink:#121212;--mute:#484846;--off:#cfcfcb;--line:1px solid var(--ink);--cast:drop-shadow(1.6px 2.2px 0 rgb(0 0 0/.17)) drop-shadow(0 1px 1.3px rgb(0 0 0/.3));--pt:env(safe-area-inset-top,0px);--pb:env(safe-area-inset-bottom,0px);--pl:max(16px,env(safe-area-inset-left,0px));--pr:max(16px,env(safe-area-inset-right,0px))}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
-body{margin:0;color:var(--ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Cpattern id='p' width='15' height='15' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='7.5' cy='7.5' r='4.5' fill-opacity='.045'/%3E%3C/pattern%3E%3Cellipse cx='50%25' cy='50%25' rx='50%25' ry='50%25' fill='url(%23p)'/%3E%3C/svg%3E") 32vw -4vh/92vw 32vh no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Cpattern id='p' width='15' height='15' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='7.5' cy='7.5' r='4.5' fill-opacity='.045'/%3E%3C/pattern%3E%3Cellipse cx='50%25' cy='50%25' rx='50%25' ry='50%25' fill='url(%23p)'/%3E%3C/svg%3E") -28vw 33vh/60vw 28vh no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E") var(--bg);font:15px/1.4 "Departure Mono",ui-monospace,Menlo,monospace;overflow-x:clip}
+body{margin:0;color:var(--ink);position:relative;background:url(lib/grain.png) 0 0/160px var(--bg);font:15px/1.4 "Departure Mono",ui-monospace,Menlo,monospace;overflow-x:clip}
+/* two faint clouds of dots behind the first page */
+body::before,body::after{content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;background:radial-gradient(circle,rgb(0 0 0/.045) 4.2px,transparent 4.8px) 0 0/15px 15px;left:32vw;top:0;width:68vw;height:28vh}
+body::after{left:0;top:33vh;width:32vw}
 button{font:inherit;min-height:44px;padding:0 10px;border:0;border-radius:0;background:none;color:inherit;cursor:pointer;touch-action:manipulation}
 button:focus-visible,input:focus-visible,#strip:has(:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
 button:disabled{opacity:.4;cursor:default}
@@ -28,6 +31,7 @@ header.top h1{margin-inline-end:auto}
 #list .row{display:flex;border:2px solid var(--ink)}
 #list .big{flex:1;display:flex;align-items:center;gap:16px;min-height:76px;padding:12px 16px;text-align:start;font-size:19px;line-height:1.15;overflow-wrap:anywhere}
 #list small{display:block;margin-top:6px;font-size:14px;line-height:1.3}
+#list h2{font-size:24px;margin:12px 0 -4px}
 #open{background:var(--ink);color:var(--bg);min-height:96px!important}
 .drop{border-left:var(--line)!important;font-size:14px}
 #note{margin:14px 0 0}
@@ -37,7 +41,7 @@ header.top h1{margin-inline-end:auto}
 a{color:inherit}
 /* player */
 #play{position:fixed;inset:0;display:grid;grid-template-rows:auto auto auto minmax(0,1fr) auto;gap:0;padding:var(--pt) var(--pr) calc(var(--pb) + 8px) var(--pl);background:var(--bg);overflow:hidden;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-#play>:not(#stage){filter:var(--cast)}
+#play>:not(#desk){filter:var(--cast)}
 #play header{display:flex;align-items:center;gap:12px;min-height:50px;border-bottom:var(--line)}
 #back{display:flex;align-items:center;gap:8px;padding-left:0}
 #title{flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0}
@@ -50,7 +54,9 @@ a{color:inherit}
 #learnt{min-height:36px;border:var(--line);margin-inline-start:auto}
 #keysNow{flex-basis:100%;margin:0;min-height:21px;display:flex;gap:4px 16px;flex-wrap:wrap}
 #keysNow i{display:inline-block;width:11px;height:11px;margin-right:7px;border:var(--line)}
-#stage{display:block;width:100%;height:100%;touch-action:none;cursor:pointer;min-height:0}
+/* the canvas is laid over its box: as a grid item, Safari would give it the height of its own picture */
+#desk{position:relative;min-height:0}
+#stage{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
 #dock{display:grid;gap:8px;padding-top:10px}
 .go{display:grid;grid-template-columns:1fr 1fr 1.3fr 1fr 1fr;gap:8px;max-width:560px;width:100%;margin:0 auto}
 .go button{display:flex;align-items:center;justify-content:center;gap:7px;border:var(--line);padding:0 4px;min-height:50px;font-size:14px}
@@ -61,7 +67,7 @@ a{color:inherit}
 .seg{display:flex;border:var(--line)}
 .seg button{min-height:38px;padding:0 9px;font-size:14px}
 .seg button+button{border-left:var(--line)}
-#speed{appearance:none;-webkit-appearance:none;width:140px;height:40px;margin:0;background:linear-gradient(90deg,var(--ink) var(--p,50%),var(--off) 0) center/100% 14px no-repeat;-webkit-mask:repeating-linear-gradient(90deg,#000 0 5px,transparent 5px 8px);mask:repeating-linear-gradient(90deg,#000 0 5px,transparent 5px 8px);cursor:pointer}
+#speed{appearance:none;-webkit-appearance:none;width:140px;height:40px;margin:0;background:linear-gradient(90deg,transparent 5px,var(--bg) 0) 0 50%/8px 14px repeat-x,linear-gradient(90deg,var(--ink) var(--p,50%),var(--off) 0) 0 50%/100% 14px no-repeat;cursor:pointer}
 #speed::-webkit-slider-thumb{-webkit-appearance:none;width:8px;height:24px;background:var(--ink)}
 #speed::-moz-range-thumb{width:8px;height:24px;border:0;border-radius:0;background:var(--ink)}
 @media(max-width:600px){#back span{display:none}#keysNow{height:44px}.tools{display:grid;grid-template-columns:auto auto;justify-content:space-between}.go{gap:6px}#speed{width:128px}.seg button{padding:0 7px}}
@@ -69,7 +75,7 @@ a{color:inherit}
 /* one line for each hand, always there: otherwise a long chord would push the keyboard down */
 @media(max-width:600px),(max-height:480px){#keysNow{flex-direction:column;flex-wrap:nowrap}}
 /* a phone on its side: controls in a column on the right */
-@media(max-height:480px){#play{grid-template:auto auto minmax(0,1fr)/minmax(0,1fr) 236px;column-gap:14px}#play header{min-height:40px}#play header button{min-height:38px}#strip{grid-column:1;margin-top:4px;height:22px}#head{grid-column:2;grid-row:1/3;align-content:start}#head h2{font-size:22px}#keysNow{font-size:13px;height:40px}#stage{grid-column:1}#dock{grid-column:2;align-content:end;padding:0;gap:4px}.go{grid-template-columns:repeat(4,1fr);gap:4px}.go button{min-height:38px}.go button span{display:none}#pp{grid-column:1/-1;grid-row:1}#pp span{display:inline!important}.tools{display:grid;grid-template-columns:1fr;gap:2px}.tools>div{flex-direction:row;align-items:center;justify-content:space-between}.seg button{min-height:30px}#speed{height:30px;width:110px}}
+@media(max-height:480px){#play{grid-template:auto auto minmax(0,1fr)/minmax(0,1fr) 236px;column-gap:14px}#play header{min-height:40px}#play header button{min-height:38px}#strip{grid-column:1;margin-top:4px;height:22px}#head{grid-column:2;grid-row:1/3;align-content:start}#head h2{font-size:22px}#keysNow{font-size:13px;height:40px}#desk{grid-column:1}#dock{grid-column:2;align-content:end;padding:0;gap:4px}.go{grid-template-columns:repeat(4,1fr);gap:4px}.go button{min-height:38px}.go button span{display:none}#pp{grid-column:1/-1;grid-row:1}#pp span{display:inline!important}.tools{display:grid;grid-template-columns:1fr;gap:2px}.tools>div{flex-direction:row;align-items:center;justify-content:space-between}.seg button{min-height:30px}#speed{height:30px;width:110px}}
 </style></head>
 <body>
 <div id="home">
@@ -85,7 +91,7 @@ a{color:inherit}
   <header><button id="back" aria-label="All pieces"><svg width="14" height="14" viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v1H3zM2 1h1v1H2zM1 2h1v1H1zM0 3h7v1H0zM1 4h1v1H1zM2 5h1v1H2zM3 6h1v1H3z" fill="currentColor"/></svg><span>Pieces</span></button><p id="title"></p></header>
   <div id="strip"><canvas aria-hidden="true"></canvas><input type="range" id="barPick" min="0" step="1" aria-label="Bar"></div>
   <div id="head"><h2 id="barNo"></h2><span id="where"></span><button id="learnt" aria-pressed="false">Learnt</button><p id="keysNow" aria-live="polite"></p></div>
-  <canvas id="stage" role="img" aria-label="Piano keyboard. The lit keys are written above."></canvas>
+  <div id="desk"><canvas id="stage" role="img" aria-label="Piano keyboard. The lit keys are written above."></canvas></div>
   <div id="dock">
     <div class="go"><button id="bPrev" aria-label="Previous bar">&lt;&lt;<span>Bar</span></button><button id="nPrev" aria-label="Previous note">&lt;<span>Note</span></button><button id="pp"><span>Listen</span></button><button id="nNext" aria-label="Next note"><span>Note</span>&gt;</button><button id="bNext" aria-label="Next bar"><span>Bar</span>&gt;&gt;</button></div>
     <div class="tools">

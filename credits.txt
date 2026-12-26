@@ -1,6 +1,22 @@
 HalfTone
 Piano: Steinway B, Versilian Community Sample Library (CC0 1.0)
-Gymnopedie No. 1 (Satie) and Prelude in C, BWV 846 (Bach): from the Mutopia Project editions (CC0 1.0), hands separated for this app
-Ode to Joy (Beethoven): easy arrangement made for this app
 Fonts: Departure Mono and Redaction 50, SIL Open Font License (texts in fonts/)
+
+Pieces
+The music is in the public domain. The files were made for this app from Mutopia Project editions (www.mutopiaproject.org),
+with the hands separated and the ornaments left out. Typeset by, and licence:
+Minuet in G: Allen Garvin, CC0 1.0
+Old French Song: David McNamara, CC0 1.0
+Prelude in A, Prelude in E minor, Raindrop Prelude, Minute Waltz: Magnus Lewis-Smith, CC0 1.0
+Of Foreign Lands and Peoples, Traumerei: Ying-Chun Liu, CC0 1.0
+Gymnopedie No. 1, Prelude in C: Mutopia Project, CC0 1.0
+Fur Elise: Stelios Samelis, CC0 1.0
+In the Hall of the Mountain King: Coyau, CC0 1.0
+Clair de Lune, Arabesque No. 1: Keith OHara, CC0 1.0
+Rondo alla Turca: Rune Zedeler and Chris Sawer, CC0 1.0
+The Entertainer, Maple Leaf Rag: Chris Sawer, CC0 1.0
+Moonlight Sonata: Stewart Holmes, CC BY-SA 2.5 (creativecommons.org/licenses/by-sa/2.5), changed as said above, same licence
+Sonata in C, K. 545: Alejandro Sierra, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Nocturne in E flat: Renato Biolcati Rinaldi, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Ode to Joy: easy arrangement made for this app
 The rest of the code: GNU GPL 3.0 (text in LICENSE)
