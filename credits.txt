@@ -1,0 +1,6 @@
+HalfTone
+Piano: Steinway B, Versilian Community Sample Library (CC0 1.0)
+Gymnopedie No. 1 (Satie) and Prelude in C, BWV 846 (Bach): from the Mutopia Project editions (CC0 1.0), hands separated for this app
+Ode to Joy (Beethoven): easy arrangement made for this app
+Fonts: Departure Mono and Redaction 50, SIL Open Font License (texts in fonts/)
+The rest of the code: GNU GPL 3.0 (text in LICENSE)
