@@ -1,4 +1,4 @@
-HalfTone
+No Sheet Sherlock
 Piano: Steinway B, Versilian Community Sample Library (CC0 1.0)
 Fonts: Departure Mono and Redaction 50, SIL Open Font License (texts in fonts/)
 

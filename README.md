@@ -1,4 +1,4 @@
-# HalfTone
+# No Sheet Sherlock
 
 Learn piano pieces one bar at a time, in one web page: **https://javridl.github.io/halftone/**
 
