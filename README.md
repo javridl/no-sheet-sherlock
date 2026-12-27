@@ -1,6 +1,6 @@
 # No Sheet Sherlock
 
-Learn piano pieces one bar at a time, in one web page: **https://javridl.github.io/halftone/**
+Learn piano pieces one bar at a time, in one web page: **https://javridl.github.io/no-sheet-sherlock/**
 
 On iPhone, open the site in Safari, then Share and *Add to Home Screen*.
 
