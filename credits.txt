@@ -16,30 +16,40 @@ Clair de Lune, Arabesque No. 1: Keith OHara, CC0 1.0
 Rondo alla Turca: Rune Zedeler and Chris Sawer, CC0 1.0
 The Entertainer, Maple Leaf Rag: Chris Sawer, CC0 1.0
 Moonlight Sonata: Stewart Holmes, CC BY-SA 2.5 (creativecommons.org/licenses/by-sa/2.5), changed as said above, same licence
-Sonata in C, K. 545: Alejandro Sierra, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Sonata in C, K. 545, both movements: Alejandro Sierra, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
 Nocturne in E flat: Renato Biolcati Rinaldi, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
-Minuet in G minor, Musette in D: Allen Garvin, CC0 1.0
-Arabesque Op. 100 No. 2: Bas Wassink, CC0 1.0
+Minuet in G minor, Minuet in G BWV Anh. 116, Musette in D, Inventions No. 4, 8 and 13: Allen Garvin, CC0 1.0
+Arabesque Op. 100 No. 2, La Candeur, La Pastorale, Innocence, Ballade Op. 100 No. 15, Sonatina Op. 20 No. 1: Bas Wassink, CC0 1.0
 Greensleeves: Ralf Axel Gehlert, CC0 1.0
-Gymnopedie No. 3: Evin Robertson, CC0 1.0
-Prelude in C minor Op. 28 No. 20, Solace: Magnus Lewis-Smith, CC0 1.0
+Gymnopedies No. 2 and 3: Evin Robertson, CC0 1.0
+Preludes in C minor Op. 28 No. 20 and in B minor, Solace: Magnus Lewis-Smith, CC0 1.0
 Sonatina in C, Waltz in A flat: Brian D. Rude, CC0 1.0
-Pathetique Sonata: Chris Sawer, CC0 1.0
+Pathetique Sonata, both movements: Chris Sawer, CC0 1.0
 Ase's Death: Deborah Lowrey, CC0 1.0
 Moment Musical No. 3: Claude Chaudron, CC0 1.0
-Waltz in B minor, Revolutionary Etude: Roland Goretzki, CC0 1.0
+Waltz in B minor, Revolutionary Etude, Aeolian Harp Etude: Roland Goretzki, CC0 1.0
 Prelude in C minor BWV 847: Davide Castellone, CC0 1.0
 Fantaisie-Impromptu: Guy D. Lederfein, CC0 1.0
 Grande Valse Brillante: Michael Tyznik, CC0 1.0
-Impromptus in G flat and in A flat: Ph. Raynaud, CC0 1.0
+Impromptus in E flat, in G flat and in A flat: Ph. Raynaud, CC0 1.0
 The Easy Winners: Tom Harke, CC0 1.0
+Minuet in F: Nicolas Morant, CC0 1.0
+March of the Wooden Soldiers: anonymous, CC0 1.0
+Morning Prayer: Rem Zolotykh, CC0 1.0
+Sonata in A, theme, Tempest Sonata: Stelios Samelis, CC0 1.0
+Intermezzo in A: Aron Fay, CC0 1.0
+Wedding Day at Troldhaugen: David Whipple, CC0 1.0
+Pineapple Rag: Coyau, CC0 1.0
 Consolation No. 3: Ryan Prince, CC BY 4.0 (creativecommons.org/licenses/by/4.0), changed as said above
-Melody Op. 68 No. 1, The Happy Farmer: Philippe Hezaine, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Melody Op. 68 No. 1, Soldiers' March, The Happy Farmer, The Wild Horseman: Philippe Hezaine, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
 The Blue Danube: Nikos Kouremenos, after Christian Mondrup, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
-Gnossienne No. 1: Knute Snortum, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Gnossienne No. 1, Arabesque No. 2: Knute Snortum, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
 Invention No. 1: Jeff Covey, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
 Aria from the Goldberg Variations: JD Erickson, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
-Nocturne in E minor: Benjamin D. Esham, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Nocturnes in E minor and in B flat minor: Benjamin D. Esham, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
 Prelude in C sharp minor: Petro Kostandy, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Gnossienne No. 3: Frederic Duperray, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Little Prelude in C: Hajo Dezelski, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
+Nocturne in D flat: Keith OHara, CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0), changed as said above, same licence
 Ode to Joy: easy arrangement made for this app
 The rest of the code: GNU GPL 3.0 (text in LICENSE)
