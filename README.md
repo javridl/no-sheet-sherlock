@@ -11,7 +11,7 @@ On iPhone, open the site in Safari, then Share and *Add to Home Screen*.
 - Each hand on its own, speed from 25% to 125%, note names as C D E or Do Re Mi
 - Press the lit keys on the screen and the piece waits for you
 - Marks the bars you have learnt and remembers where you were
-- Twenty-one pieces included, from Ode to Joy and the Minuet in G to Clair de Lune, Für Elise, the Moonlight Sonata and The Entertainer. Ornaments such as grace notes are left out
+- Fifty pieces included, in three levels, from Ode to Joy and the Minuet in G to Für Elise, Clair de Lune, The Entertainer and the Revolutionary Étude. Ornaments such as grace notes are left out
 - Works offline after the first visit. Scores stay on your device and are never uploaded
 
 ## Run it locally
@@ -26,6 +26,8 @@ No build step. Serve the folder with any web server, for example `python3 -m htt
 | Pieces in `pieces/`: public-domain music, made for this app from [Mutopia Project](https://www.mutopiaproject.org) editions. The typesetters are named in `credits.txt` | CC0, except the ones below |
 | `pieces/moonlight-sonata.mid`, typeset by Stewart Holmes | CC BY-SA 2.5 |
 | `pieces/sonata-in-c.mid`, typeset by Alejandro Sierra, and `pieces/nocturne-op9-2.mid`, by Renato Biolcati Rinaldi | CC BY-SA 4.0 |
+| `pieces/consolation-3.mid`, typeset by Ryan Prince | CC BY 4.0 |
+| `melody.mid` and `the-happy-farmer.mid`, typeset by Philippe Hézaine; `the-blue-danube.mid`, by Nikos Kouremenos; `gnossienne-1.mid`, by Knute Snortum; `invention-1.mid`, by Jeff Covey; `goldberg-aria.mid`, by JD Erickson; `nocturne-op72-1.mid`, by Benjamin D. Esham; `prelude-in-c-sharp-minor.mid`, by Petro Kostandy | CC BY-SA 4.0 |
 | `pieces/ode-to-joy.mid` (Beethoven): easy arrangement made for this app | GPL 3.0, like the code |
 | Departure Mono and Redaction 50 fonts | OFL 1.1, see `fonts/` |
 
